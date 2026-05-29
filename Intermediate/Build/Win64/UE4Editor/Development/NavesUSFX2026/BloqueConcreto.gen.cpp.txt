@@ -1,0 +1,7 @@
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/BloqueConcreto.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026\Bloque.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueConcreto.generated.h

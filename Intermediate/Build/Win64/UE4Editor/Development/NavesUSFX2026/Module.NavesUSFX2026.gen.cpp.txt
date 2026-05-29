@@ -1,0 +1,110 @@
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Amigo.gen.cpp
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/Amigo.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Amigo.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/AmigoArmado.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/AmigoArmado.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026\Decorador.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Decorador.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AmigoArmado.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/AmigoBasico.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/AmigoBasico.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AmigoBasico.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/AmigoSofisticado.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/AmigoSofisticado.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AmigoSofisticado.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Bloque.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/Bloque.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/BloqueConcreto.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/BloqueConcreto.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueConcreto.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/BloqueMadera.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/BloqueMadera.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueMadera.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/BloqueMetalico.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/BloqueMetalico.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueMetalico.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Bonus.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/Bonus.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/BuilderPlataforma.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/BuilderPlataforma.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BuilderPlataforma.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Decorador.gen.cpp
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/DecoradorAmigo.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/DecoradorAmigo.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\DecoradorAmigo.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/DirectorPlataformas.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/DirectorPlataformas.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\DirectorPlataformas.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/EfectoVisualAlienigena.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/EfectoVisualAlienigena.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026\IEfectoVisual.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\IEfectoVisual.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EfectoVisualAlienigena.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/EfectoVisualAnimal.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/EfectoVisualAnimal.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EfectoVisualAnimal.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Enemigo.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/Enemigo.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Enemigo.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/EnemigoAlienigena.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/EnemigoAlienigena.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAlienigena.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/EnemigoAnimal.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/EnemigoAnimal.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/EnemigoFantasma.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/EnemigoFantasma.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoFantasma.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/FabricaAlienigena.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/FabricaAlienigena.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/NoExportTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Math/UnitConversion.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Math/UnitConversion.inl
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Internationalization/PolyglotTextData.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\AssetRegistry/ARFilter.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026\IFabricaEnemigos.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\IFabricaEnemigos.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FabricaAlienigena.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/FacadeEscenario.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/FacadeEscenario.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FacadeEscenario.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/FacadeNivel.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/FacadeNivel.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FacadeNivel.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/GeneradorLaberinto.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/GeneradorLaberinto.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/IEfectoVisual.gen.cpp
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/IFabricaEnemigos.gen.cpp
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/NavesUSFX2026.init.gen.cpp
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/NavesUSFX2026GameMode.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/NavesUSFX2026GameMode.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026GameMode.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/NavesUSFX2026Pawn.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/NavesUSFX2026Pawn.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/NavesUSFX2026Projectile.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/NavesUSFX2026Projectile.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Projectile.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/ObstaculoEnemigo.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/ObstaculoEnemigo.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\ObstaculoEnemigo.generated.h
+C:/Users/Victus/Downloads/NavesUSFX2026-master/NavesUSFX2026-master/Intermediate/Build/Win64/UE4Editor/Inc/NavesUSFX2026/Pared.gen.cpp
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026/Pared.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Pared.generated.h

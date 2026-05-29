@@ -1,0 +1,2 @@
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Source\NavesUSFX2026\NavesUSFX2026.h

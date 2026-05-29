@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-NavesUSFX2026-2308.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\NavesUSFX2026Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Module.NavesUSFX2026.cpp.obj"
+"C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Module.NavesUSFX2026.gen.cpp.obj"
+"C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Default.rc2.res"
+/OUT:"C:\Users\Victus\Downloads\NavesUSFX2026-master\NavesUSFX2026-master\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\UE4Editor-NavesUSFX2026-2308.lib"
